@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "noonwalk": {
+      "type": "http",
+      "url": "https://noon-walk.magicteams.ai/mcp"
+    }
+  }
+}

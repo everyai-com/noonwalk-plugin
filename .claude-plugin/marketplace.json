@@ -1,0 +1,14 @@
+{
+  "name": "noonwalk",
+  "description": "NoonWalk: Plan dog walks and costs.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "noonwalk",
+      "source": "./",
+      "description": "Plan dog walks and costs: estimate walk cost, fit walk budget, compare walkers, plan walk schedule, get exercise guide, draft walker request."
+    }
+  ]
+}
