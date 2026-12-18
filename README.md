@@ -4,14 +4,8 @@ Plan dog walks and costs. A Claude plugin by Magicteams AI that connects the Noo
 
 Tools: Estimate walk cost, Fit walk budget, Compare walkers, Plan walk schedule, Get exercise guide, Draft walker request.
 
-- Website: https://noon-walk.magicteams.ai/
-- Privacy: https://noon-walk.magicteams.ai/privacy
-- Terms: https://noon-walk.magicteams.ai/terms
-- Support: https://noon-walk.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/noonwalk-plugin
-/plugin install noonwalk@noonwalk
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.
